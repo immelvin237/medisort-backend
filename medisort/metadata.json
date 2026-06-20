@@ -1,0 +1,6 @@
+{
+  "name": "MediSort CM",
+  "description": "An interactive, fully responsive healthcare waste classification and sorting compliance system utilizing the Gemini API to analyze hospital discarded assets and provide WHO-aligned sanitation procedures.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
